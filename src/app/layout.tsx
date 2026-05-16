@@ -22,6 +22,7 @@ export const metadata: Metadata = {
     languages: { en: "/", "zh-CN": "/", "x-default": "/" },
   },
   openGraph: {
+    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "The Imitation Atlas 模仿图谱 · what AI imitates" }],
     title: "The Imitation Atlas · 模仿图谱",
     description: "Eleven paradigms. Two open questions. A bilingual map of how AI mimics nature and mind.",
     url: "https://imitation-atlas.psyverse.fun/",
@@ -31,6 +32,7 @@ export const metadata: Metadata = {
     alternateLocale: ["zh_CN"],
   },
   twitter: {
+    images: ["/twitter-image.png"],
     card: "summary_large_image",
     title: "The Imitation Atlas · 模仿图谱",
     description: "A bilingual map of how AI mimics nature and mind.",
